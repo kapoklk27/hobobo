@@ -1,0 +1,29 @@
+{
+  "updated_at": "2025-08-12T05:59:17.364771Z",
+  "raffles": [
+    {
+      "id": "raffle-001",
+      "title": "HOBO Neon Genesis \u2013 Car Giveaway",
+      "description": "Buy a ticket with $HOBO. At sold out, 1 winner gets the car; others keep their collectible NFT ticket.",
+      "image": "assets/sample_raffle.jpg",
+      "chain": "dev",
+      "vip_only": false,
+      "ticket_price": 0.5,
+      "ticket_currency": "SOL",
+      "supply": 100,
+      "start_utc": "2025-08-12T00:00:00Z",
+      "end_utc": "2025-09-01T00:00:00Z",
+      "token_mint": "DEV_MINT_ADDRESS_PLACEHOLDER",
+      "prizes": [
+        {
+          "name": "Car (Grand Prize)",
+          "qty": 1
+        },
+        {
+          "name": "Merch Pack",
+          "qty": 10
+        }
+      ]
+    }
+  ]
+}

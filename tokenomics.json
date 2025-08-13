@@ -1,0 +1,13 @@
+{
+  "name": "HomelessMemeCoin",
+  "ticker": "HOBO",
+  "chain": "Solana",
+  "supply": 690000000000,
+  "decimals": 6,
+  "tax_buy": 0,
+  "tax_sell": 0,
+  "distribution": {
+    "liquidity": 0.9,
+    "marketing_and_giveaways": 0.1
+  }
+}

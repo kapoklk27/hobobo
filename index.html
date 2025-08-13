@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>$HOBO — HomelessMemeCoin | From Street to Moon</title>
+  <meta name="description" content="$HOBO — the neon meme coin that flips from street to billionaire. 0% tax, 690B supply."/>
+  <meta property="og:title" content="$HOBO — HomelessMemeCoin"/>
+  <meta property="og:description" content="From Street to Moon. 0% tax, 690B supply."/>
+  <meta property="og:image" content="assets/logo_square_1024.png"/>
+  <link rel="icon" type="image/png" href="assets/logo_circle_512.png"/>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <header class="nav">
+    <div class="brand">
+      <img src="assets/logo.png" alt="$HOBO logo"/>
+      <div>
+        <h1>$HOBO</h1>
+        <p>HomelessMemeCoin — From Street to Moon</p>
+      </div>
+    </div>
+    <nav class="links">
+      <a href="#buy">Buy</a>
+      <a href="#about">About</a>
+      <a href="#roadmap">Roadmap</a>
+      <a href="#donations">Donations</a>
+      <a href="#memes">Memes</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="buy">
+    <div class="hero-inner">
+      <img class="hero-logo" src="assets/logo_square_1024.png" alt="$HOBO neon"/>
+      <h2>From Street to Moon 🚀</h2>
+      <p>The degen memecoin in neon mode. 0% tax • 690,000,000,000 supply • Solana</p>
+      <div class="cta">
+        <a class="btn" id="buyBtn" href="#" target="_blank" rel="noopener">Buy on Pump.fun</a>
+        <a class="btn ghost" id="raydiumBtn" href="#" target="_blank" rel="noopener">Raydium (soon)</a>
+      </div>
+      <div class="ticker">
+        <div>MCAP: <span id="mcap">$0</span></div>
+        <div>Holders: <span id="holders">0</span></div>
+        <div>Charity Wallet: <span id="charity">Not set</span></div>
+      </div>
+      <p class="contract"><strong>Token:</strong> <span id="token">To be announced</span></p>
+    </div>
+  </section>
+
+  <section id="about" class="panel">
+    <h3>What is $HOBO?</h3>
+    <p>$HOBO is a meme-first coin with real-world flair. 90% to liquidity, 10% to marketing/giveaways & documented help-drops.</p>
+    <ul>
+      <li><b>Chain:</b> Solana</li>
+      <li><b>Supply:</b> 690,000,000,000</li>
+      <li><b>Taxes:</b> 0%</li>
+    </ul>
+  </section>
+
+  <section id="roadmap" class="panel">
+    <h3>Roadmap</h3>
+    <div class="cards">
+      <div class="card">
+        <h4>Phase 1 — Cardboard & Dream</h4>
+        <ul>
+          <li>Launch on Pump.fun</li>
+          <li>Daily memes + giveaways</li>
+          <li>Website + Telegram + X</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h4>Phase 2 — Lambo from Dumpster</h4>
+        <ul>
+          <li>Merch drops</li>
+          <li>First help-drops (documented)</li>
+          <li>Spaces with degen creators</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h4>Phase 3 — Hobo Billionaires Club</h4>
+        <ul>
+          <li>NFT collectibles</li>
+          <li>Raffles for holders</li>
+          <li>Raydium/CEX listings push</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="donations" class="panel">
+    <h3>Donation Transparency</h3>
+    <p>Set your token & charity wallet. We’ll display links and keep it saved locally.</p>
+    <div class="form">
+      <input id="tokenInput" placeholder="Paste token mint address"/>
+      <input id="buyLink" placeholder="Paste Pump.fun buy URL"/>
+      <input id="charityInput" placeholder="Paste charity wallet (Solana)"/>
+      <button class="btn" id="saveBtn">Save</button>
+    </div>
+    <p class="small">No server required — saved in your browser.</p>
+  </section>
+
+  <section id="memes" class="panel">
+    <h3>Top Meme Lords</h3>
+    <div class="gallery" id="gallery">
+      <figure><img src="assets/logo_neon_hobo.png" alt="meme"/></figure>
+      <figure><img src="assets/logo_neon_hobo_billionaire.png" alt="meme"/></figure>
+      <figure><img src="assets/poster_will_pump_hobo.png" alt="poster"/></figure>
+    </div>
+    <div class="form">
+      <input type="file" id="memeFile" accept="image/*"/>
+      <button class="btn" id="uploadBtn">Upload Meme</button>
+    </div>
+  </section>
+
+  <section id="faq" class="panel">
+    <h3>FAQ</h3>
+    <details>
+      <summary>Is $HOBO a charity?</summary>
+      <p>$HOBO is a meme coin. Some funds may be used for community help-drops, documented for transparency. Not financial advice.</p>
+    </details>
+    <details>
+      <summary>Contract taxes?</summary>
+      <p>0% buy/sell tax.</p>
+    </details>
+  </section>
+
+  <footer class="footer">
+    <p>© 2025 $HOBO — HomelessMemeCoin. From Street to Moon.</p>
+  </footer>
+
+  <script src="script.js"></script>
+  <script defer src="js/hobo_inject.js"></script>
+</body>
+</html>

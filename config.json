@@ -1,0 +1,23 @@
+{
+  "app_name": "HOBO Launch Kit Neon",
+  "admin_pass": "hobo123",
+  "mode": "dev",
+  "chains": {
+    "dev": {
+      "label": "Solana Devnet",
+      "rpc": "https://api.devnet.solana.com",
+      "explorer": "https://explorer.solana.com/?cluster=devnet"
+    },
+    "main": {
+      "label": "Solana Mainnet",
+      "rpc": "https://api.mainnet-beta.solana.com",
+      "explorer": "https://explorer.solana.com/"
+    }
+  },
+  "token": {
+    "symbol": "HOBO",
+    "decimals": 9,
+    "mint_dev": "DEV_MINT_ADDRESS_PLACEHOLDER",
+    "mint_main": "MAIN_MINT_ADDRESS_PLACEHOLDER"
+  }
+}
